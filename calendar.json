@@ -1,0 +1,93 @@
+{
+  "390c3e7a-40ad-4589-8680-f840a10e9321": {
+   "id": "390c3e7a-40ad-4589-8680-f840a10e9321",
+   "title": "Созвон",
+   "start_at": "2025-06-13T16:00:00Z",
+   "priority": "",
+   "reminder": null
+  },
+  "3a2933ea-d629-4619-a70c-7d259105e566": {
+   "id": "3a2933ea-d629-4619-a70c-7d259105e566",
+   "title": "Забивание гвоздей",
+   "start_at": "2025-07-16T19:00:00Z",
+   "priority": "high",
+   "reminder": null
+  },
+  "45a6879a-b054-49a1-af2c-82fe71fe661f": {
+   "id": "45a6879a-b054-49a1-af2c-82fe71fe661f",
+   "title": "Стрижка",
+   "start_at": "2025-07-16T19:00:00Z",
+   "priority": "high",
+   "reminder": null
+  },
+  "5d54d3c5-0520-4148-b42b-3a0da8125be2": {
+   "id": "5d54d3c5-0520-4148-b42b-3a0da8125be2",
+   "title": "Созвон",
+   "start_at": "2025-06-13T16:00:00Z",
+   "priority": "",
+   "reminder": null
+  },
+  "7e323487-3a14-4bcd-9a63-91da2035913d": {
+   "id": "7e323487-3a14-4bcd-9a63-91da2035913d",
+   "title": "Важная встреча",
+   "start_at": "2025-06-12T15:00:00Z",
+   "priority": "",
+   "reminder": null
+  },
+  "93b24d2f-77e9-4731-b67b-6ea945110525": {
+   "id": "93b24d2f-77e9-4731-b67b-6ea945110525",
+   "title": "Важная встреча",
+   "start_at": "2025-07-15T09:30:00Z",
+   "priority": "low",
+   "reminder": null
+  },
+  "a8272f9f-126f-43d5-b573-3dee765cc4fd": {
+   "id": "a8272f9f-126f-43d5-b573-3dee765cc4fd",
+   "title": "Созвон",
+   "start_at": "2025-06-13T16:00:00Z",
+   "priority": "",
+   "reminder": null
+  },
+  "bdae0d7c-ff96-4261-b4fe-665ec3643e3f": {
+   "id": "bdae0d7c-ff96-4261-b4fe-665ec3643e3f",
+   "title": "Важная встреча",
+   "start_at": "2025-06-12T15:00:00Z",
+   "priority": "",
+   "reminder": null
+  },
+  "dbd77b36-7321-40f3-be95-a396f75c95f3": {
+   "id": "dbd77b36-7321-40f3-be95-a396f75c95f3",
+   "title": "Книжный зал",
+   "start_at": "2025-07-17T10:40:00Z",
+   "priority": "medium",
+   "reminder": null
+  },
+  "e13f3941-39cf-4dcf-a229-6b48a7561c20": {
+   "id": "e13f3941-39cf-4dcf-a229-6b48a7561c20",
+   "title": "Спортзал",
+   "start_at": "2025-07-17T10:40:00Z",
+   "priority": "medium",
+   "reminder": null
+  },
+  "f9b35e00-7377-49f9-9949-5f56b25eb752": {
+   "id": "f9b35e00-7377-49f9-9949-5f56b25eb752",
+   "title": "Важная встреча",
+   "start_at": "2025-07-15T09:30:00Z",
+   "priority": "low",
+   "reminder": null
+  },
+  "ff80052a-6f3f-466c-a6f8-b8c2e65f6ffc": {
+   "id": "ff80052a-6f3f-466c-a6f8-b8c2e65f6ffc",
+   "title": "Спортзал",
+   "start_at": "2025-07-17T10:40:00Z",
+   "priority": "medium",
+   "reminder": null
+  },
+  "ffdcfaef-1213-4c81-9c2a-fc6386bb0587": {
+   "id": "ffdcfaef-1213-4c81-9c2a-fc6386bb0587",
+   "title": "Важная встреча",
+   "start_at": "2025-06-12T15:00:00Z",
+   "priority": "",
+   "reminder": null
+  }
+ }
